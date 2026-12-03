@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learning Modules | Krishna Rhythm Academy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="logo">Krishna Rhythm Academy</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="styles.html">Styles</a></li>
+      <li><a href="modules.html" class="active">Modules</a></li>
+      <li><a href="instructors.html">Instructors</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="contact.html" class="btn-gold">Join Now</a></li>
+    </ul>
+  </nav>
+
+  <section class="page-banner">
+    <h1>Learning Modules & Tutorials</h1>
+    <p>Follow structured 4-week modules with detailed tutorial breakdowns</p>
+  </section>
+
+  <main class="container">
+    <h2 class="section-title">Beginner Hip-Hop: Module 1</h2>
+    <p class="section-subtitle">Filter tutorials by focus area or launch a lesson preview</p>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="filterModules('all', this)">All Lessons</button>
+      <button class="filter-btn" onclick="filterModules('foundation', this)">Foundations</button>
+      <button class="filter-btn" onclick="filterModules('choreo', this)">Choreography</button>
+    </div>
+
+    <div class="timeline" id="moduleList">
+      <div class="module-item" data-category="foundation">
+        <div class="step-badge">1</div>
+        <img class="module-thumb" src="https://images.unsplash.com/photo-1535525153412-5a42439a210d?auto=format&fit=crop&w=500&q=80" alt="Lesson 1 Intro">
+        <div class="module-info">
+          <h3>1. Intro: Posture, Bounce & Groove</h3>
+          <p><strong>Tutorial Description:</strong> Learn proper athletic stance, weight transfer, and the foundational hip-hop bounce across 8-count musical phrases. Includes warm-up drills and tempo practice.</p>
+          <div class="module-meta">Duration: Week 1 . 35 Mins Video Tutorial</div>
+        </div>
+        <button class="btn-teal" onclick="openLesson('1. Intro: Posture, Bounce & Groove', 'Focuses on relaxed knee flexion, chest bounce, and staying locked into an 85 BPM beat.')">Start Lesson</button>
+      </div>
+
+      <div class="module-item" data-category="foundation">
+        <div class="step-badge">2</div>
+        <img class="module-thumb" src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=500&q=80" alt="Lesson 2 Basics">
+        <div class="module-info">
+          <h3>2. Basics: Party Steps & Footwork</h3>
+          <p><strong>Tutorial Description:</strong> Step-by-step breakdown of classic party steps including the Two-Step, Bart Simpson, Running Man, and Monastery with slow-motion front and back angles.</p>
+          <div class="module-meta">Duration: Week 2 & 45 Mins Video Tutorial</div>
+        </div>
+        <button class="btn-teal" onclick="openLesson('2. Basics: Party Steps & Footwork', 'Covers foot placement, hip engagement, and clean transitions between foundational party steps.')">Start Lesson</button>
+      </div>
+
+      <div class="module-item" data-category="foundation">
+        <div class="step-badge">3</div>
+        <img class="module-thumb" src="https://images.unsplash.com/photo-1508700929628-666bc8bd84ea?auto=format&fit=crop&w=500&q=80" alt="Lesson 3 Rhythm">
+        <div class="module-info">
+          <h3>3. Rhythm: Isolations & Musicality</h3>
+          <p><strong>Tutorial Description:</strong> Train chest, shoulder, and head isolations while learning how to hit snare accents, bass drops, and vocal textures in music.</p>
+          <div class="module-meta">Duration: Week 3 & 40 Mins Video Tutorial</div>
+        </div>
+        <button class="btn-teal" onclick="openLesson('3. Rhythm: Isolations & Musicality', 'Teaches you how to separate upper-body isolations from lower-body footwork.')">Start Lesson</button>
+      </div>
+
+      <div class="module-item" data-category="choreo">
+        <div class="step-badge">4</div>
+        <img class="module-thumb" src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=500&q=80" alt="Lesson 4 Choreography">
+        <div class="module-info">
+          <h3>4. Choreography: Full 4-Eight Routine</h3>
+          <p><strong>Tutorial Description:</strong> Combine all movements from Weeks 1–3 into a complete 32-count routine performed at 75%, 90%, and 100% speed with instructor cues.</p>
+          <div class="module-meta">Duration: Week 4 & 50 Mins Video Tutorial</div>
+        </div>
+        <button class="btn-teal" onclick="openLesson('4. Choreography: Full 4-Eight Routine', 'Complete routine walkthrough with counts, musical cues, and performance tips.')">Start Lesson</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Interactive Tutorial Preview Modal -->
+  <div class="modal" id="lessonModal">
+    <div class="modal-content">
+      <span class="close-modal" onclick="closeLesson()">&times;</span>
+      <h3 id="modalTitle" style="color: #004d4d; margin-bottom: 0.8rem;"></h3>
+      <p id="modalDesc" style="color:#006666; margin-bottom: 1.5rem;"></p>
+      <div style="background: #408546; padding: 1rem; border-radius: 6px; margin-bottom: 1.2rem; font-size: 0.9rem;">
+        <strong>Included Resources:</strong> Mirror-view HD video, count sheet PDF, and practice loop track.
+      </div>
+      <button class="btn-gold" onclick="closeLesson()">Mark Ready to Practice</button>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-bottom">&copy; 2026 Rhythm & Krishna Rhythm Academy. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
